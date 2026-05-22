@@ -126,6 +126,72 @@ const pdfs = [
     description: "TVET compilation PDF",
     file: "pdfs/TVET_COMPILATION_FOR_TUTORS.pdf",
     tag: "TVET"
+  },
+  {
+    title: "NTC_PEDAGOGY",
+    description: "Pedagogy PDF",
+    file: "pdfs/NTC_PEDAGOGY.pdf",
+    tag: "NTC"
+  },
+  {
+    title: "NTC-Numeracy",
+    description: "Numeracy PDF",
+    file: "pdfs/NTC-Numeracy.pdf",
+    tag: "NTC"
+  },
+  {
+    title: "NTS",
+    description: "NTS PDF",
+    file: "pdfs/NTS.pdf",
+    tag: "NTS"
+  },
+  {
+    title: "PMEDJ3",
+    description: "PMEDJ3 PDF",
+    file: "pdfs/PMEDJ3.pdf",
+    tag: "PMEDJ3"
+  },
+  {
+    title: "GTLE",
+    description: "GTLE PDF",
+    file: "pdfs/GTLE.pdf",
+    tag: "GTLE"
+  },
+  {
+    title: "FRENCH",
+    description: "French PDF",
+    file: "pdfs/FRENCH.pdf",
+    tag: "French"
+  },
+  {
+    title: "3RD_YEAR",
+    description: "Third year PDF",
+    file: "pdfs/3RD_YEAR.pdf",
+    tag: "3RD_YEAR"
+  },
+  {
+    title: "Communication",
+    description: "Word document",
+    file: "pdfs/Communication.doc",
+    tag: "Word"
+  },
+  {
+    title: "READING",
+    description: "Word document",
+    file: "pdfs/READING.docx",
+    tag: "Word"
+  },
+  {
+    title: "UNIVERSITY OF GHANA",
+    description: "Word document",
+    file: "pdfs/UNIVERSITY_OF_GHANA.docx",
+    tag: "Word"
+  },
+  {
+    title: "UNIVERSITY-OF-GHANA-tvet",
+    description: "Word document",
+    file: "pdfs/UNIVERSITY-OF-GHANA-tvet.docx",
+    tag: "Word"
   }
 ];
 
